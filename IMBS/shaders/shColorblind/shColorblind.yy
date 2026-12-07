@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shColorblind",
+  "name":"shColorblind",
+  "parent":{
+    "name":"Settings",
+    "path":"folders/Settings.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

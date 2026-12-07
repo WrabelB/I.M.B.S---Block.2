@@ -1,15 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"oStart",
+  "%Name":"oUIBrightnessTest",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"oStart",
+  "name":"oUIBrightnessTest",
   "overriddenProperties":[],
   "parent":{
-    "name":"IMBS",
-    "path":"IMBS.yyp",
+    "name":"UI",
+    "path":"folders/Settings/UI.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -25,13 +25,14 @@
   "physicsShape":1,
   "physicsShapePoints":[],
   "physicsStartAwake":true,
-  "properties":[],
+  "properties":[
+  ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sStart",
-    "path":"sprites/sStart/sStart.yy",
+    "name":"sBrightnessTest",
+    "path":"sprites/sBrightnessTest/sBrightnessTest.yy",
   },
   "spriteMaskId":null,
   "visible":true,

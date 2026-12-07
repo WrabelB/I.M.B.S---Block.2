@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_lang",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_lang",
+  "parent":{
+    "name":"Settings",
+    "path":"folders/Settings.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
