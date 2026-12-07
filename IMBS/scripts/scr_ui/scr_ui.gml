@@ -104,7 +104,7 @@ function ui_apply_font(){
 	{
 		global.ui_font = fnt_dyslexic;
 	}else{
-		global.ui_font = (asset_get_type("fnt_ui") == asset_font) ? asset_get_index("fnt_ui") : -1;
+		global.ui_font = fnt_arial;
 	}
 }
 

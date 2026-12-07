@@ -15,6 +15,7 @@ last_my = mouse_y;
 if (keyboard_check_pressed(ord("E")) || keyboard_check_pressed(vk_tab)) {
     switch_tab(tab + 1);
 }
+
 if (keyboard_check_pressed(ord("Q"))) {
     switch_tab(tab - 1);
 }
