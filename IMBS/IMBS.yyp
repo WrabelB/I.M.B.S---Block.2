@@ -24,6 +24,7 @@
   },
   "name":"IMBS",
   "resources":[
+    {"id":{"name":"fnt_dyslexic","path":"fonts/fnt_dyslexic/fnt_dyslexic.yy",},},
     {"id":{"name":"oGame","path":"objects/oGame/oGame.yy",},},
     {"id":{"name":"oOptionRow","path":"objects/oOptionRow/oOptionRow.yy",},},
     {"id":{"name":"oSettingsMenu","path":"objects/oSettingsMenu/oSettingsMenu.yy",},},

@@ -94,11 +94,20 @@ function ui_button_draw() {
 
 global.ui_font = -1;
 
-// Uses the font asset "fnt_ui" if the project has one (add ő ű Ő Ű to its character range).
-// Without it the built-in font is used, which can't draw accented letters.
-function ui_init_font() {
-    global.ui_font = (asset_get_type("fnt_ui") == asset_font) ? asset_get_index("fnt_ui") : -1;
+
+
+
+// Function which checks if the setting is turned on for dyslecic font. If it is, then it changes the font 
+// to dyslexic. If its not, it keeps the font default. (Else . . .)
+function ui_apply_font(){
+	if(global.settings.dyslexic_font)
+	{
+		global.ui_font = fnt_dyslexic;
+	}else{
+		global.ui_font = (asset_get_type("fnt_ui") == asset_font) ? asset_get_index("fnt_ui") : -1;
+	}
 }
+
 
 // _size is roughly the height of the capital letters in pixels.
 // _outline > 0 gives the text a dark outline and a drop shadow that thick.

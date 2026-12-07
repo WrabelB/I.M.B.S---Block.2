@@ -50,7 +50,9 @@ function settings_defaults() {
         cb_type: CB_TYPE.NONE,
         cb_severity: 10, // 10 = full colour blindness
         cb_correct: true,
-        cb_simulate: false // shows the game the way a colour-blind player sees it
+        cb_simulate: false, // shows the game the way a colour-blind player sees it
+		
+		dyslexic_font: false // dyslexic font setting here for On or Off
     };
 }
 
@@ -136,6 +138,7 @@ function settings_apply_all() {
     settings_apply_window();
     settings_apply_vsync();
     settings_apply_audio();
+	ui_apply_font();
 }
 
 // Called after a single setting has changed.
@@ -156,6 +159,9 @@ function settings_apply_key(_key) {
         case "vol_sfx":
             settings_apply_audio();
             break;
+		case "dyslexic_font": // Dyslexic font added as a case
+			ui_apply_font();
+			break;
     }
 }
 

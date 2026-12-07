@@ -66,7 +66,10 @@ global.lang_table = {
         col_yellow: "SÁRGA",
         col_green: "ZÖLD",
         stamp_ok: "ENGEDÉLYEZVE",
-        stamp_no: "ELUTASÍTVA"
+        stamp_no: "ELUTASÍTVA",
+		
+		opt_dyslexic_font: "Diszlexiás betűtípus",
+		desc_dyslexic_font: "Könnyebben olvasható betűtípusra váltja a játék szövegeit.",
     },
 
     en: {
@@ -124,7 +127,10 @@ global.lang_table = {
         col_yellow: "YELLOW",
         col_green: "GREEN",
         stamp_ok: "APPROVED",
-        stamp_no: "DENIED"
+        stamp_no: "DENIED",
+		
+		opt_dyslexic_font: "Dyslexic font",
+		desc_dyslexic_font: "Makes it easier to read for dyslexic persons.",
     }
 };
 
