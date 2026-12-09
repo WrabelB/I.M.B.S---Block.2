@@ -61,6 +61,7 @@
     {"id":{"name":"scr_ui","path":"scripts/scr_ui/scr_ui.yy",},},
     {"id":{"name":"shColorblind","path":"shaders/shColorblind/shColorblind.yy",},},
     {"id":{"name":"sndApprove","path":"sounds/sndApprove/sndApprove.yy",},},
+    {"id":{"name":"sndSlotMachine","path":"sounds/sndSlotMachine/sndSlotMachine.yy",},},
     {"id":{"name":"sApprove","path":"sprites/sApprove/sApprove.yy",},},
     {"id":{"name":"sArrowButton","path":"sprites/sArrowButton/sArrowButton.yy",},},
     {"id":{"name":"sBgDots","path":"sprites/sBgDots/sBgDots.yy",},},

@@ -6,3 +6,4 @@ mistakes = 0;
 
 message = ""; // "Correct! ..." or "Mistake! ...", shown on the card after a decision
 notebook = []; // culture notes the player found
+end_sound= false;
