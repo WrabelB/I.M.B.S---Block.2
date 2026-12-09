@@ -70,6 +70,14 @@ global.lang_table = {
 		
 		opt_dyslexic_font: "Diszlexiás betűtípus",
 		desc_dyslexic_font: "Könnyebben olvasható betűtípusra váltja a játék szövegeit.",
+
+        // GameRoom: the notebook on the left
+        notebook_title: "JEGYZETFÜZET",
+        notebook_rules: "Szabályok:",
+        rule_photo: "- A fotónak egyeznie kell",
+        rule_stamp: "- A pecsét mindig kerek",
+        rule_story: "- A történetnek stimmelnie kell",
+        notebook_notes: "Kulturális jegyzetek:",
     },
 
     en: {
@@ -131,6 +139,14 @@ global.lang_table = {
 		
 		opt_dyslexic_font: "Dyslexic font",
 		desc_dyslexic_font: "Makes it easier to read for dyslexic persons.",
+
+        // GameRoom: the notebook on the left
+        notebook_title: "NOTEBOOK",
+        notebook_rules: "Rules:",
+        rule_photo: "- Photo must match",
+        rule_stamp: "- Stamps are always round",
+        rule_story: "- Story must make sense",
+        notebook_notes: "Culture notes:",
     }
 };
 
