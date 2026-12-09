@@ -1,5 +1,8 @@
 walk_speed = 8;
 booth_x = room_width / 2; // stops in the middle of the room
+jump = 0;
+ground= y
+
 
 // "arriving" -> "waiting" -> "leaving"
 state = "arriving";
