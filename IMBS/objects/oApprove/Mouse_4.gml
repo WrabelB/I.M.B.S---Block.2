@@ -1,6 +1,7 @@
 // only works if someone is waiting at the booth
 if (instance_exists(oTraveler) && oTraveler.state == "waiting") {
 
+	audio_play_sound(sndApprove, 1, false, settings_gain_sfx())
     // approving is right if the traveler is NOT a fraud
     if (oTraveler.is_fraud == false) {
         oDesk.correct += 1;
