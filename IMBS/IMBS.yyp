@@ -53,6 +53,7 @@
     {"id":{"name":"oUIText","path":"objects/oUIText/oUIText.yy",},},
     {"id":{"name":"oUIToggle","path":"objects/oUIToggle/oUIToggle.yy",},},
     {"id":{"name":"oWarning","path":"objects/oWarning/oWarning.yy",},},
+    {"id":{"name":"rad","path":"objects/rad/rad.yy",},},
     {"id":{"name":"GameRoom","path":"rooms/GameRoom/GameRoom.yy",},},
     {"id":{"name":"Settings","path":"rooms/Settings/Settings.yy",},},
     {"id":{"name":"Warning","path":"rooms/Warning/Warning.yy",},},
